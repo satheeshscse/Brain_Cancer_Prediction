@@ -6,3 +6,10 @@ Scikit-learn
 
 Libraries
 pip install pandas matplotlib scikit-learn
+input features:
+  - Age
+  - Headache
+  - MRI Score
+  - Tumor Size
+- target variable:
+  - Cancer
