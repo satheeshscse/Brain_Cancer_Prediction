@@ -1,0 +1,8 @@
+Technologies Used
+Python
+Pandas
+Matplotlib
+Scikit-learn
+
+Libraries
+pip install pandas matplotlib scikit-learn
